@@ -1,0 +1,45 @@
+.comparison-chart-container {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.comparison-chart-container:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
+
+.chart-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+/* Recharts overrides - use CSS variables for brand colors */
+.comparison-chart-container .recharts-cartesian-grid-horizontal line,
+.comparison-chart-container .recharts-cartesian-grid-vertical line {
+  stroke: #e2e8f0;
+  stroke-dasharray: 3 3;
+}
+
+.comparison-chart-container .recharts-legend-item-text {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.comparison-chart-container .recharts-tooltip-wrapper {
+  outline: none;
+}
+
+.comparison-chart-container .recharts-default-tooltip {
+  padding: 0.5rem 0.75rem !important;
+  border-radius: var(--radius-sm) !important;
+  border: 1px solid var(--border) !important;
+  font-size: 0.875rem !important;
+  box-shadow: var(--shadow-md) !important;
+}

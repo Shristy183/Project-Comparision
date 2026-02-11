@@ -1,0 +1,89 @@
+.metric-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.metric-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  flex: 1;
+}
+
+.metric-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric-comparison {
+  margin-top: 0.5rem;
+}
+
+.comparison-text {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.comparison-text.positive {
+  color: var(--success);
+}
+
+.comparison-text.negative {
+  color: var(--danger);
+}
+
+.comparison-text.neutral {
+  color: var(--text-muted);
+}
+
+.trend-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+  margin-left: 0.25rem;
+}
+
+.trend-icon.up {
+  color: var(--success);
+}
+
+.trend-icon.down {
+  color: var(--danger);
+}
+
+.trend-icon.neutral {
+  color: var(--text-muted);
+}
+
+/* Database-specific accent (optional - add class from parent) */
+.metric-card[data-db="crossref"] {
+  border-left: 3px solid var(--accent-crossref);
+}
+
+.metric-card[data-db="openalex"] {
+  border-left: 3px solid var(--accent-openalex);
+}
